@@ -6,27 +6,27 @@ export function Process() {
     {
       icon: Search,
       title: "Research & Discovery",
-      description: "Engage users and stakeholders to uncover workflows, pain points, and real-world context that guide meaningful solutions.",
+      description: "Engage users and stakeholders to uncover workflows, pain points and real-world context that guide meaningful solutions.",
     },
     {
       icon: Lightbulb,
       title: "Ideation & Strategy",
-      description: "Brainstorm ideas, map multi-role workflows, and structure information to balance user needs, business goals, and technical feasibility.",
+      description: "Brainstorm ideas, map multi-role workflows and structure information to balance user needs, business goals and technical feasibility.",
     },
     {
       icon: Pencil,
       title: "Design & Prototyping",
-      description: "Translate concepts into wireframes, high-fidelity mockups, and interactive prototypes, keeping designs practical, clear, and adaptable.",
+      description: "Translate concepts into wireframes, high-fidelity mockups and interactive prototypes, keeping designs practical, clear and adaptable.",
     },
     {
       icon: TestTube,
       title: "Testing & Iteration",
-      description: "Validate designs through usability testing and feedback, refining solutions for accessibility, compliance, and multi-role effectiveness.",
+      description: "Validate designs through usability testing and feedback, refining solutions for accessibility, compliance and multi-role effectiveness.",
     },
     {
       icon: TrendingUp,
       title: "Implementation & Impact",
-      description: "Collaborate with engineering to deliver scalable, consistent solutions and measure outcomes like adoption, efficiency, and error reduction.",
+      description: "Collaborate with engineering to deliver scalable, consistent solutions and measure outcomes like adoption, efficiency and error reduction.",
     },
   ];
 
