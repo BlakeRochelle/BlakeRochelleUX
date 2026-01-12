@@ -48,7 +48,7 @@ export default function App() {
 
   const caseStudies: CaseStudy[] = [
     {
-      title: "Commerical Auto Underwriter Research Tool",
+      title: "Commercial Auto Underwriter Research Tool",
       description: "Simplified complex data into clear insights, helping underwriters flag fraud efficiently and saving the company hundreds of thousands each year.",
       role: "UX/UI Designer and Developer",
       duration: "4 months",
